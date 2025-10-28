@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="alaa-ezzat , alaa-ezzat school, school alaa-ezzat ,
+    alkhosoas school , secondary school , مدرسه الشهيد علاء عزت, الشهيد علاء عزت,
+    مدرسه الخصوص بنين , المدرسه التي بجانب القسم بالخصوص 
+    "
+    />
+    <meta
+      name="description"
+      content="مدرسه الشهيد علاء عزت للثانوي بني محافظه القليوبيه 
+    بالخصوص للطلاب المتفوقين"
+    />
+    <title>مدرسة الشهيد علاء عزت | التميز والإبداع</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <link
+      rel="icon"
+      href="https://scontent.fcai20-4.fna.fbcdn.net/v/t39.30808-6/273049297_1581191322265376_8675951011644306849_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=2285d6&_nc_ohc=cwtvWhpfSx0Q7kNvwH-HYFl&_nc_oc=AdlT8lSNbXtOhea_7DpsMXzMzk7JFhteDFkWpwt8ATFgYra5elExCmfYfuR00FP9-TY&_nc_zt=23&_nc_ht=scontent.fcai20-4.fna&_nc_gid=utRi01AhMoLLQJSws--qMQ&oh=00_Aff_wQGlrb2oL6Ftz7FmJ2Tca4m_zq7heLgwH0IMk2XDWQ&oe=69068079"
+    />
+    <link rel="stylesheet" href="assets/style/main.css" />
+    <link rel="stylesheet" href="assets/style/style.css" />
+  </head>
+  <body data-name="home">
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+
+    <div class="project">
+      <!-- Glass Morphism Navigation -->
+      <nav
+        class="navbar navbar-expand-lg navbar-glass fixed-top"
+        id="navbar-box"
+      ></nav>
+
+      <!-- Hero Section with 3D Effect -->
+      <section id="hero" class="hero-section">
+        <div class="hero-content">
+          <div class="floating-elements">
+            <div class="float-item item-1"><i class="fas fa-book"></i></div>
+            <div class="float-item item-2">
+              <i class="fas fa-microscope"></i>
+            </div>
+            <div class="float-item item-3"><i class="fas fa-trophy"></i></div>
+            <div class="float-item item-4">
+              <i class="fa-solid fa-pencil"></i>
+            </div>
+            <div class="float-item item-5">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="float-item item-6">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+          </div>
+
+          <h1 class="hero-title" data-text="مدرسة الشهيد علاء عزت">
+            مدرسة الشهيد علاء عزت
+          </h1>
+          <p class="hero-subtitle">نحو مستقبل مشرق بجيل واعي ومتعلم</p>
+
+          <div class="hero-buttons">
+            <button
+              class="btn btn-glow-primary btn-glow-oct"
+              onclick="window.location.href = 'oct.html';"
+            >
+              <i class="fas fa-running"></i> لوحة شهر أكتوبر
+            </button>
+
+            <button
+              class="btn btn-glow-secondary"
+              onclick="scrollToSection('excellent')"
+            >
+              <i class="fas fa-star"></i> الطلاب المتفوقين
+            </button>
+          </div>
+        </div>
+
+        <div class="scroll-indicator">
+          <div class="mouse">
+            <div class="wheel"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Stats Section -->
+      <section class="stats-section">
+        <div class="container">
+          <!-- the parent element of all dives -->
+          <div class="row">
+            <div class="col-md-3 col-6 card-animation">
+              <div class="stat-card neumorphism">
+                <i class="fas fa-users"></i>
+                <h3 class="counter" data-target="1500">0</h3>
+                <p>طالب</p>
+              </div>
+            </div>
+
+            <div class="col-md-3 col-6 card-animation">
+              <div class="stat-card neumorphism">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <h3 class="counter" data-target="68">0</h3>
+                <p>مدرس</p>
+              </div>
+            </div>
+            <div class="col-md-3 col-6 card-animation">
+              <div class="stat-card neumorphism">
+                <i class="fas fa-trophy"></i>
+                <h3 class="counter" data-target="45">0</h3>
+                <p>طالب متفوق</p>
+              </div>
+            </div>
+            <div class="col-md-3 col-6 card-animation">
+              <div class="stat-card neumorphism">
+                <i class="fas fa-calendar-alt"></i>
+                <h3 class="counter" data-target="12">0</h3>
+                <p>نشاط شهري</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Excellent Students Section -->
+      <section id="excellent" class="excellent-section card-animation">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">🏆 نجوم المدرسة</h2>
+            <p class="section-subtitle">
+              الطلاب المتفوقين الذين يرفعون رأس المدرسة عاليًا
+            </p>
+          </div>
+
+          <div class="row" id="excellentStudentsContainer">
+            <!-- Students will be loaded by JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Activities Section -->
+      <section id="activities" class="activities-section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">🎭 الأنشطة الطلابية</h2>
+            <p class="section-subtitle">أنشطة متنوعة تنمي مواهب الطلاب</p>
+          </div>
+
+          <div class="activities-grid">
+            <div class="activity-card card-animation" data-activity="sports">
+              <div class="activity-icon">
+                <i class="fas fa-football-ball"></i>
+              </div>
+              <h4>الأنشطة الرياضية</h4>
+              <p>كرة قدم - سلة - طائرة - ألعاب قوى</p>
+            </div>
+
+            <div class="activity-card card-animation" data-activity="cultural">
+              <div class="activity-icon">
+                <i class="fas fa-theater-masks"></i>
+              </div>
+              <h4>الأنشطة الثقافية</h4>
+              <p>مسرح - شعر - أدب - مناظرات</p>
+            </div>
+
+            <div
+              class="activity-card card-animation"
+              data-activity="scientific"
+            >
+              <div class="activity-icon">
+                <i class="fas fa-microscope"></i>
+              </div>
+              <h4>الأنشطة العلمية</h4>
+              <p>مشاريع بحثية - معارض علمية</p>
+            </div>
+
+            <div class="activity-card card-animation" data-activity="art">
+              <div class="activity-icon">
+                <i class="fas fa-palette"></i>
+              </div>
+              <h4>الأنشطة الفنية</h4>
+              <p>رسم - تشكيل - خط عربي</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rules Section -->
+      <section id="rules" class="rules-section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title card-animation-show">📜 قوانين المدرسة</h2>
+            <p class="section-subtitle card-animation-show">
+              ضوابط وقواعد يجب الالتزام بها
+            </p>
+          </div>
+
+          <div class="rules-accordion">
+            <div class="accordion-item neumorphism card-animation-show">
+              <div class="accordion-header">
+                <i class="fas fa-user-tie"></i>
+                <h5>الالتزام بالزي المدرسي</h5>
+
+                <i class="fas fa-chevron-down"></i>
+              </div>
+
+              <div class="accordion-content">
+                <p>الالتزام الكامل بالزي المدرسي الرسمي خلال اليوم الدراسي</p>
+              </div>
+            </div>
+
+            <div class="accordion-item neumorphism card-animation-show">
+              <div class="accordion-header">
+                <i class="fas fa-clock"></i>
+                <h5>المواظبة على الحضور</h5>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-content">
+                <p>الحضور قبل بدء الطابور ب 10 دقائق والانتظام في الحضور</p>
+              </div>
+            </div>
+
+            <div class="accordion-item neumorphism card-animation-show">
+              <div class="accordion-header">
+                <i class="fas fa-handshake"></i>
+                <h5>السلوك القويم</h5>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="accordion-content">
+                <p>
+                  الالتزام بالأخلاق الحميدة واحترام الكادر التعليمي والإداري
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Qureo iframe part -->
+      <section class="video card-animation-show">
+        <div class="container">
+          <div class="video-box row justify-content-center align-items-center">
+            <div class="box col-12 col-md-4 col-lg-6 text-center">
+              <h3>منصه كوريو</h3>
+              <p class="my-3">
+                لدخول على منصة كوريو Qureo | شرح المنصة والتعامل معها
+              </p>
+
+              <a href="https://me-portal.qureo.education/login"
+                ><button class="btn btn-glow-primary">الدخول للمنصه</button></a
+              >
+            </div>
+
+            <div class="box col-12 col-md-7 col-lg-5">
+              <iframe
+                class="iframeBox w-100"
+                src="https://www.youtube.com/embed/pd-Ai6rb0WM"
+                title="الدخول على منصة كوريو Qureo | شرح المنصة والتعامل معها"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media;
+              gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                loading="lazy"
+                allowfullscreen
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Footer -->
+      <footer class="footer"></footer>
+
+      <!-- go up arrow -->
+      <div class="go-up"><i class="fa-solid fa-arrow-up"></i></div>
+    </div>
+    <div id="load">
+      <!-- From Uiverse.io by gustavofusco -->
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        height="200px"
+        width="200px"
+        viewBox="0 0 200 200"
+        class="pencil"
+      >
+        <defs>
+          <clipPath id="pencil-eraser">
+            <rect height="30" width="30" ry="5" rx="5"></rect>
+          </clipPath>
+        </defs>
+        <circle
+          transform="rotate(-113,100,100)"
+          stroke-linecap="round"
+          stroke-dashoffset="439.82"
+          stroke-dasharray="439.82 439.82"
+          stroke-width="2"
+          stroke="currentColor"
+          fill="none"
+          r="70"
+          class="pencil__stroke"
+        ></circle>
+        <g transform="translate(100,100)" class="pencil__rotate">
+          <g fill="none">
+            <circle
+              transform="rotate(-90)"
+              stroke-dashoffset="402"
+              stroke-dasharray="402.12 402.12"
+              stroke-width="30"
+              stroke="hsl(223,90%,50%)"
+              r="64"
+              class="pencil__body1"
+            ></circle>
+            <circle
+              transform="rotate(-90)"
+              stroke-dashoffset="465"
+              stroke-dasharray="464.96 464.96"
+              stroke-width="10"
+              stroke="hsl(223,90%,60%)"
+              r="74"
+              class="pencil__body2"
+            ></circle>
+            <circle
+              transform="rotate(-90)"
+              stroke-dashoffset="339"
+              stroke-dasharray="339.29 339.29"
+              stroke-width="10"
+              stroke="hsl(223,90%,40%)"
+              r="54"
+              class="pencil__body3"
+            ></circle>
+          </g>
+          <g transform="rotate(-90) translate(49,0)" class="pencil__eraser">
+            <g class="pencil__eraser-skew">
+              <rect
+                height="30"
+                width="30"
+                ry="5"
+                rx="5"
+                fill="hsl(223,90%,70%)"
+              ></rect>
+              <rect
+                clip-path="url(#pencil-eraser)"
+                height="30"
+                width="5"
+                fill="hsl(223,90%,60%)"
+              ></rect>
+              <rect height="20" width="30" fill="hsl(223,10%,90%)"></rect>
+              <rect height="20" width="15" fill="hsl(223,10%,70%)"></rect>
+              <rect height="20" width="5" fill="hsl(223,10%,80%)"></rect>
+              <rect
+                height="2"
+                width="30"
+                y="6"
+                fill="hsla(223,10%,10%,0.2)"
+              ></rect>
+              <rect
+                height="2"
+                width="30"
+                y="13"
+                fill="hsla(223,10%,10%,0.2)"
+              ></rect>
+            </g>
+          </g>
+          <g transform="rotate(-90) translate(49,-30)" class="pencil__point">
+            <polygon points="15 0,30 30,0 30" fill="hsl(33,90%,70%)"></polygon>
+            <polygon points="15 0,6 30,0 30" fill="hsl(33,90%,50%)"></polygon>
+            <polygon
+              points="15 0,20 10,10 10"
+              fill="hsl(223,10%,10%)"
+            ></polygon>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

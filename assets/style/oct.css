@@ -1,0 +1,491 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+* {
+  list-style: none !important;
+  text-decoration: none !important;
+}
+:root {
+  --primary-blue: #1e3a8a;
+  --secondary-blue: #3b82f6;
+  --accent-gold: #f59e0b;
+  --accent-green: #10b981;
+  --accent-red: #dc2626;
+  --dark-bg: #0f172a;
+  --light-bg: #f8fafc;
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --text-light: #ffffff;
+  --text-dark: #1e293b;
+  --cairo: "Cairo", sans-serif;
+}
+body {
+  background: var(--text-dark);
+}
+/* work in hero section */
+.project {
+  display: none;
+}
+.hero {
+  height: 100vh;
+}
+.hero .title-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  text-align: center;
+  transition: 1.3s ease;
+  transform: translateY(150px);
+  opacity: 0;
+}
+
+.hero .title-hero h1 {
+  font-size: 4vw;
+  background: linear-gradient(45deg, var(--text-light), var(--accent-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+}
+.hero .title-hero p {
+  font-size: 19px;
+}
+.hero .title-hero .btn-hero {
+  text-align: center;
+}
+.hero .title-hero .btn-hero button {
+  background: var(--primary-blue);
+  color: var(--text-light);
+  border: none;
+  outline: none;
+  padding: 10px 15px;
+  margin: 0 3px;
+}
+.hero .title-hero .btn-hero button:hover {
+  background: var(--secondary-blue);
+}
+.hero .title-hero .btn-hero,
+.hero .title-hero h1,
+.hero .title-hero p {
+  width: 90%;
+}
+/* work in right img */
+
+.img-hero .img-frame {
+  width: 100%;
+  max-height: 400px;
+  border-radius: 7px;
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  width: 400px;
+  z-index: 10;
+}
+.img-hero .img-frame img {
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+  border-radius: 7px;
+  filter: brightness(70%);
+}
+
+/* about */
+.about {
+  height: 500px;
+  background: var(--glass-bg);
+  position: relative;
+  align-content: center;
+}
+.about .container .image-about-me {
+  display: none;
+}
+.content-about h1 {
+  font-weight: 800;
+}
+.content-about p {
+  line-height: 30px;
+  font-family: var(--cairo);
+}
+.badge-class {
+  background: var(--secondary-blue) !important;
+  color: var(--text-light) !important;
+}
+.badge {
+  margin: 0 1px;
+}
+.btn-social-media a {
+  transition: 0.4s ease;
+  -webkit-box-reflect: below 2px
+    linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.9));
+}
+.btn-social-media a:hover {
+  transform: translateY(5px);
+}
+/* manger of school */
+.theManger {
+  margin: 120px 0;
+  background: var(--glass-bg);
+}
+.theManger .container h1 {
+  font-size: 60px;
+  font-weight: 800;
+  text-shadow: 2px 3px 0px var(--accent-gold);
+  background: linear-gradient(50deg, var(--text-light), var(--accent-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.card {
+  max-width: 500px;
+  background: #eee;
+  color: var(--dark-bg);
+  transition: 1.5s ease;
+  border: 4px solid var(--accent-gold);
+  box-shadow: 0 0 7px var(--accent-gold);
+  margin: 20px 0 !important;
+}
+.card-body {
+  padding: 20px;
+}
+.box-img {
+  overflow: hidden;
+}
+.img-card {
+  height: 250px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+.img-card:hover {
+  transform: scale(1.1);
+}
+
+/* <!-- مجلس اتحاد الطلاب --> */
+.studentUnited {
+  width: 100%;
+  height: 100vh;
+  /* transition: 0.4s ease; */
+}
+.carousel-item {
+  width: 100%;
+  height: 100vh;
+}
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.carousel-caption h5 {
+  font-size: 30px;
+  font-weight: 800;
+  text-shadow: 2px 1px 0px var(--accent-gold);
+  background: linear-gradient(50deg, var(--text-light), var(--accent-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: floating 3s ease-in-out infinite;
+}
+
+.carousel-control-prev:hover > .moving-btns,
+.carousel-control-next:hover > .moving-btns {
+  color: var(--accent-gold);
+}
+.moving-btns {
+  font-size: 50px;
+  color: var(--light-bg);
+}
+
+@keyframes floating {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* responsive */
+/* Responsive for phones */
+@media screen and (max-width: 576px) {
+  /* work in hero section */
+  .hero-content .container {
+    margin: 0;
+  }
+  .hero .title-hero {
+    gap: 20px;
+    justify-content: center;
+    width: 100% !important;
+    height: 100vh;
+  }
+  .hero .title-hero h1 {
+    font-size: 30px;
+    font-weight: 900;
+  }
+  .hero .title-hero .btn-hero button {
+    margin: 7px 3px;
+  }
+  .hero .title-hero .btn-hero button:active {
+    background: var(--secondary-blue);
+  }
+
+  /* work in right img */
+
+  .img-hero .img-frame {
+    display: none;
+  }
+
+  /* about */
+  .about {
+    height: 500px;
+    background: var(--glass-bg);
+    position: relative;
+    align-content: center;
+    animation-duration: 3s;
+  }
+  .content-about h1 {
+    font-size: 35px;
+  }
+  .content-about p {
+    line-height: 33px;
+  }
+  .badge-class {
+    padding: 3px;
+  }
+  .badge {
+    margin: 0 2px;
+  }
+  .btn-social-media a {
+    font-size: 35px !important;
+  }
+  .btn-social-media a:active {
+    transform: translateY(5px);
+  }
+  /* work in card */
+  .card {
+    max-width: 85% !important;
+    margin: 23px 0 !important;
+    border: 1px solid var(--glass-border) !important;
+    box-shadow: 0 0 0;
+    padding: 5px;
+    background: var(--glass-bg);
+    color: var(--text-light) !important;
+  }
+  .card h5 {
+    font-size: 30px;
+  }
+  .card .text-body-secondary {
+    color: silver !important;
+  }
+  .img-card2 {
+    object-position: 0 -100px;
+  }
+  .paregraphe::before {
+    content: "لماذا ؟";
+    width: 100%;
+    display: block;
+    margin: 8px 0;
+    text-align: center;
+    font-size: 30px;
+  }
+  .paregraphe {
+    margin-top: 30px !important;
+    width: 87%;
+    padding: 12px;
+    background: var(--glass-bg);
+    box-shadow: 0 0 20px var(--glass-bg);
+    border-radius: 10px;
+    line-height: 32px;
+  }
+
+  .studentUnited {
+    padding: 10px;
+    height: auto !important;
+  }
+  .studentUnited::before {
+    content: "المزيد";
+    width: 100%;
+    display: block;
+    margin: 8px 0;
+    text-align: center;
+    font-size: 30px;
+    background: var(--dark-bg);
+  }
+  .carousel-item {
+    overflow: hidden;
+    border-radius: 10px;
+    height: 350px;
+  }
+  .carousel-caption h5 {
+    font-size: 22px !important;
+  }
+  footer {
+    margin: 0 !important;
+    text-align: center;
+  }
+  footer .container .row > div {
+    margin: 2px 0;
+  }
+  .contact {
+    text-align: center;
+  }
+  .contact p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  @keyframes apper {
+    from {
+      opacity: 0;
+      transform: scale(0.7) translateY(100px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+}
+/* Responsive for Tablets */
+@media screen and (min-width: 577px) and (max-width: 992px) {
+  .hero {
+    height: 600px !important;
+  }
+  .hero-content .container .img-hero {
+    height: 350px;
+  }
+  .hero-content .container .img-hero div {
+    width: 300px;
+    height: 350px;
+  }
+  .img-frame {
+    position: relative;
+    padding: 5px;
+  }
+  .hero-content .container .img-hero div img {
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    border-radius: 20px;
+  }
+  .hero .title-hero .btn-hero button {
+    margin: 10px;
+  }
+
+  .border-shape {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    display: flex;
+    place-content: center;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 20px;
+  }
+
+  .border-shape::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    background-image: linear-gradient(
+      180deg,
+      rgb(192, 92, 11),
+      var(--secondary-blue)
+    );
+    height: 130%;
+    animation: rotBGimg 3s linear infinite;
+    transition: all 0.2s linear;
+  }
+
+  @keyframes rotBGimg {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .border-shape::after {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border-radius: 15px;
+  }
+
+  /* about me */
+  .about .container {
+    justify-content: center !important;
+  }
+  .about .container .image-about-me {
+    display: block;
+    max-height: 300px;
+    transform: translateY(-60px);
+  }
+  .about .container .image-about-me img {
+    width: 100%;
+    width: 300px;
+    object-fit: cover;
+    filter: drop-shadow(10px 30px 0px var(--primary-blue));
+  }
+
+  .content-about h1 {
+    font-size: 35px;
+  }
+  .content-about p {
+    line-height: 34px;
+  }
+  .badge-class {
+    padding: 4px;
+  }
+  .badge {
+    margin: 3px 2px;
+    font-size: 16px;
+  }
+  .btn-social-media a {
+    font-size: 45px !important;
+  }
+  /* work in cards */
+  .theManger .container {
+    justify-content: space-around;
+  }
+  .card {
+    width: 320px;
+    border: none !important;
+    box-shadow: 0 0 0;
+    margin: 30px 0px !important;
+    background: var(--glass-bg);
+    color: var(--text-light) !important;
+    border-radius: 10px;
+  }
+  .card .card-title {
+    color: var(--accent-gold);
+    font-size: 27px !important;
+    font-weight: bold;
+  }
+  .text-body-secondary {
+    color: silver !important;
+  }
+
+  .img-card {
+    padding-top: 20px;
+  }
+  .paregraphe {
+    line-height: 30px;
+    color: var(--text-light);
+    background: var(--glass-bg);
+    padding: 10px;
+    border-radius: 10px;
+  }
+  /* work in caousel finally !! */
+  /* <!-- مجلس اتحاد الطلاب --> */
+  .studentUnited,
+  .carousel-item {
+    height: 60vh;
+  }
+}
